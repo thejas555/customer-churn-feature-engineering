@@ -33,6 +33,27 @@ End-to-end exploratory data analysis, data quality remediation, feature construc
 
 ---
 
+## Visual Highlights
+
+### 1. Churn Distribution & Key Categorical Drivers
+![Churn Distribution and Key Categoricals](report_figures/fig1_churn_categoricals.png)
+
+### 2. True Missingness vs. Semantic `"None"`
+![True Missing Value Percentages](report_figures/fig2_missing_values.png)
+
+### 3. Numeric Distributions & Skewness Remediation (`log1p`)
+![Numeric Distributions](report_figures/fig3_numeric_distributions.png)
+![Before and After log1p Transformation](report_figures/fig5_log_transform_comparison.png)
+
+### 4. Correlation Heatmap & Feature Selection (Mutual Information)
+![Numeric Correlation Heatmap](report_figures/fig4_correlation_heatmap.png)
+![Top 15 Features by Mutual Information](report_figures/fig6_feature_selection_mi.png)
+
+### 5. PCA Explained Variance Evaluation
+![PCA Scree and Cumulative Explained Variance](report_figures/fig7_pca_variance.png)
+
+---
+
 ## Repository Structure
 
 ```text
